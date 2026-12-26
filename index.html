@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Calculus 12 worked solutions</title>
+<meta name="claude:search" content="A worked-solutions answer key for Pre-Calculus 12 notes. Students pick a unit and lesson, click a practice question in a grid, see the answer (or a hint, for proofs), then press Show work for numbered steps. Knitted yarn banner, red, charcoal and gold on white.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161414);--ink:light-dark(#1f1f1f,#f0ecec);--mute:light-dark(#595959,#b9b0b0);--main:light-dark(#c00000,#ff8a80);--band:light-dark(#c00000,#7a0c0c);--soft:light-dark(#f5f3f3,#2a2424);--line:light-dark(#dcd6d6,#453a3a);--acc:light-dark(#404040,#e0c25a);--card:light-dark(#ffffff,#1f1b1b);--org:light-dark(#8a6900,#e0c25a);--gold:#d8b848}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.katex{font-size:1.08em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:14px 16px 0}
+.banner{position:relative;max-width:1240px;margin:auto;container-type:inline-size}
+.banner img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 2px 10px #0002}
+.ttl{margin-bottom:12px}
+.ttl h1{margin:0;font-size:clamp(22px,3.2vw,34px);line-height:1.1;font-weight:800;color:#fff}
+.kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ffe08a;margin-bottom:2px}
+.ttl p{margin:4px 0 0;opacity:.92}
+.band{background:var(--band);color:#fff;margin:14px -16px 0;padding:14px 16px}
+.band .in{max-width:1240px;margin:auto}
+.picks{display:grid;grid-template-columns:repeat(2,minmax(0,420px));gap:10px}
+@media(max-width:640px){.picks{grid-template-columns:minmax(0,1fr)}}
+.pick{display:grid;gap:4px;font-size:13px;font-weight:600}
+.pick select:disabled{opacity:.6}
+.pick select{min-height:44px;font-size:16px;border-radius:10px;border:0;padding:0 10px;background:#fff;color:#152222}
+.hrow{max-width:1240px;margin:auto}
+.menu{display:flex;gap:10px;margin-bottom:10px}
+.menu a,.menu span{flex:1 1 0;display:flex;flex-direction:column;justify-content:center;min-height:38px;padding:4px 10px;border-radius:9px;font-size:14px;font-weight:700;text-align:center;text-decoration:none;border:1px solid var(--main);background:var(--card);color:var(--main);line-height:1.2}
+.menu a[aria-current]{background:var(--main);color:var(--bg)}
+.menu a:hover{filter:brightness(1.08)}
+.menu span{opacity:.5;cursor:default;border-style:dashed}
+.menu small{display:block;font-size:10px;font-weight:600}
+@media(max-width:640px){.menu{gap:6px}.menu a,.menu span{font-size:13px;padding:4px 6px}}
+</style>
+<header>
+<div class="hrow">
+<!-- course menu is hidden for now: delete the word hidden in the next line to show it -->
+<nav class="menu" aria-label="Courses" hidden>
+<a href="https://mrhuangmath.github.io/ibmath11/">IB Math 11</a>
+<a href="index.html" aria-current="page">Pre-Calc 12</a>
+<span aria-disabled="true" title="Coming soon">Pre-Calc 11<small>coming soon</small></span>
+</nav>
+<div class="banner"><img src="banner.jpg" alt="Mr. Huang Math — Pre-Calculus 12" width="3000" height="800">
+</div>
+</div>
+<div class="band"><div class="in">
+<div class="ttl"><div class="kick">Worked solutions</div><h1 id="title">Choose a unit</h1>
+<p>Choose your unit and a lesson, or the unit review, then click a question to see its answer, or a hint if it is a proof. Press <b>Show work</b> for the full solution.</p></div>
+<div class="picks"><label class="pick">Unit<select id="su"><option value="">Choose a unit…</option></select></label>
+<label class="pick">Lesson<select id="sl" disabled><option value="">Choose a unit first</option></select></label></div>
+</div></div>
+</header>
+
+<style>
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:auto;padding:20px 16px 40px}
+.empty{color:var(--mute);font-size:17px;padding:24px 4px}
+/* question grid */
+.grid{display:grid;gap:14px}
+.les{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:14px 16px}
+.les h2{margin:0 0 10px;font-size:19px;line-height:1.25}
+.les h2 span{color:var(--main)}
+.cols{display:grid;gap:14px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)!important}}
+.col h3{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--mute);border-bottom:2px solid var(--soft);padding-bottom:4px}
+.col h3 b{color:var(--acc)}
+.qrow{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.chip{min-width:46px;min-height:40px;padding:0 8px;border-radius:9px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font-weight:700;font-size:15px;cursor:pointer}
+.ex{margin-bottom:12px}.ex:last-child{margin-bottom:0}
+.ex h4{margin:0 0 5px;font-size:14px;font-weight:600;color:var(--mute)}.ex h4 b{color:var(--ink);font-weight:800;margin-right:6px}
+.ex .qrow{margin:0}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip[aria-current=true]{background:var(--main);border-color:var(--main);color:var(--bg)}
+/* question view */
+.view{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:20px;scroll-margin-top:12px}
+@media(max-width:860px){.view{grid-template-columns:minmax(0,1fr)}}
+.work{border:1px solid var(--line);border-radius:16px;background:var(--card);background-image:linear-gradient(var(--soft) 1px,transparent 1px),linear-gradient(90deg,var(--soft) 1px,transparent 1px);background-size:24px 24px;padding:18px}
+.wh{margin:0 0 10px;font-size:20px;line-height:1.2}
+.top{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center;margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.top .nav{display:flex;gap:6px}
+.top button{min-height:32px;padding:0 10px;font-size:13px;border-radius:8px;border:1px solid var(--main);background:var(--card);color:var(--main);font-weight:700}
+.top button:disabled{opacity:.4;cursor:default}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--main);border:1px solid var(--line)}
+.tag.ib{background:var(--main);color:var(--bg);border-color:var(--main)}
+.stem{margin:0 0 10px;color:var(--mute)}
+.q{display:flex;gap:6px;align-items:baseline;margin:0 0 10px;color:var(--mute)}
+.q b{color:inherit}.q b.n{flex:none;display:inline-grid;place-items:center;width:25px;height:25px;border:1.5px solid currentColor;border-radius:50%;font-size:13px;line-height:1}
+.ans.hint{background:color-mix(in srgb,var(--gold) 12%,var(--card));border-color:var(--gold)}.ans.hint .lab{color:var(--org)}.ans.hint .m{font-size:16px;overflow-x:visible}
+.q{flex-wrap:wrap}.q>span{flex:1 1 0}
+img.fig{display:block;max-width:min(100%,380px);max-height:260px;width:auto;height:auto;margin:10px 0 2px;background:#fff;border-radius:8px;padding:4px}
+.q .figw{flex:0 0 100%}
+.ans{margin-top:14px;background:var(--card);border:2px solid var(--main);border-radius:12px;padding:10px 14px}
+.ans .lab{font-size:13px;font-weight:800;color:var(--main);letter-spacing:.04em;text-transform:uppercase}
+.ans .m{font-size:19px;line-height:1.6;overflow-x:auto;overflow-y:hidden;padding:4px 0}
+.showw{margin-top:14px;min-height:46px;padding:0 20px;border-radius:10px;border:0;background:var(--main);color:var(--bg);font-weight:800;font-size:16px}
+ol.steps{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+ol.steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.sd{font-size:16px}
+.sd b{color:var(--main)}
+.sg{margin-top:10px;max-width:420px}.sg.t{max-width:230px}.sg svg{display:block;width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:8px}.sg text{font:12px Figtree,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:3.5px;stroke-linejoin:round}.sg .tk{fill:var(--mute);font-size:10px}
+.sm{margin-top:8px;padding:8px 12px;background:var(--soft);border-radius:8px;font-size:18px;line-height:1.6;overflow-x:auto;overflow-y:hidden}
+/* room above and below tall fractions, so wrapped lines do not touch */
+:is(.sm,.m,.mq,.ma,.q,.stem,.ref p) .base{margin-block:4px}
+/* side panels */
+aside{display:grid;gap:16px;position:sticky;top:12px}
+@media(max-width:860px){aside{position:static}}
+.panel{border-radius:16px;padding:16px 18px;border:1px solid var(--line);background:var(--card)}
+.panel h2{margin:0 0 8px;font-size:20px;line-height:1.2}
+.helps{display:flex;flex-wrap:wrap;gap:8px}
+.helps button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--main);background:var(--card);color:var(--main);font-weight:600}
+.helps button[aria-expanded=true]{background:var(--main);color:var(--bg)}
+.ref{margin-top:12px;border-left:4px solid var(--main);padding:4px 0 4px 12px;display:none}
+.ref.open{display:block}
+.ref h3{margin:0 0 6px;font-size:17px}
+.ref p{margin:0 0 6px;line-height:1.6}
+.more .mq{font-size:17px;line-height:1.6;margin:4px 0 10px}
+.more button{min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--acc);background:var(--card);color:var(--acc);font-weight:700}
+.more .ma{overflow-x:auto;overflow-y:hidden;margin:10px 0 0;padding-bottom:4px;line-height:1.6;display:none}
+.more .ma.open{display:block}
+</style>
+<div class="wrap">
+<p class="empty" id="empty">Choose your unit above, then a lesson, to see its practice questions.</p>
+<div class="grid" id="grid" hidden></div>
+
+<div class="view" id="view" hidden>
+<section class="work" aria-live="polite">
+<h2 class="wh">Question and Answer</h2>
+<div class="meta" id="meta"></div>
+<p class="stem" id="stem"></p>
+<div class="q" id="q"></div>
+<div class="ans" id="box"><div class="lab" id="lab">Answer</div><div class="m" id="ans"></div></div>
+<button class="showw" id="bwork" aria-expanded="false" aria-controls="steps">Show work</button>
+<ol class="steps" id="steps" hidden></ol>
+<div class="top"><button id="up">↑ All questions</button><div class="nav"><button id="prev" aria-label="Previous question">← Prev</button><button id="next" aria-label="Next question">Next →</button></div></div>
+</section>
+<aside>
+<div class="panel"><h2>Need a refresher?</h2><div class="helps" id="helps"></div><div class="ref" id="ref"></div></div>
+<div class="panel more"><h2>More practice</h2><div id="more"></div></div>
+</aside>
+</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="data9.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// text with $...$ maths; \$ is a literal dollar sign
+function tex(s, big){
+  let out = '', buf = '', m = false;
+  const flush = () => {
+    if (m) { try { out += katex.renderToString((big ? '\\displaystyle ' : '') + buf, {throwOnError:false, strict:false}); } catch(e){ out += esc(buf); } }
+    else out += esc(buf.replace(/\\\$/g, '$'));
+    buf = '';
+  };
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (c === '\\' && s[i+1] === '$') { buf += '\\$'; i++; continue; }
+    if (c === '$') { flush(); m = !m; continue; }
+    buf += c;
+  }
+  flush();
+  return out;
+}
+const line = s => s.split('<br>').map(x => tex(x, true)).join('<br>');
+const html = s => s.split('<br>').map(x => tex(x)).join('<br>');
+// sketch graph for a step. g = {f: expr or [expr, expr], x:[a,b], y:[c,d], va:[], ha:[], vl:[], hl:[],
+//   pts:[[x,y,label,pos]], tick: t or [tx,ty], dom:[a,b], axes (asymptotes are the axes: not drawn)}
+// a graph line can also be a triangle in a quadrant: {tri:[x,y], lab:[xLabel,yLabel,rLabel], ang:"A"}
+function tri(g){
+  const S = 220, c = S / 2, [x, y] = g.tri, k = 78 / Math.max(Math.abs(x), Math.abs(y) * 1.05), px = c + x * k, py = c - y * k, sx = Math.sign(x), sy = Math.sign(y);
+  let t = Math.atan2(y, x); if (t < 0) t += 2 * Math.PI;
+  const R = 17, big = t > Math.PI ? 1 : 0, len = Math.hypot(px - c, py - c), nx = -(py - c) / len, ny = (px - c) / len, up = ny * sy < 0 ? 1 : -1;
+  const T = (a, b, s, an, f) => `<text x="${a}" y="${b}" text-anchor="${an}"${f ? ` style="fill:${f}"` : ''}>${esc(s)}</text>`;
+  const rx = (c + px) / 2 + nx * up * 13, ry = (c + py) / 2 + ny * up * 13 + 4;
+  return `<svg viewBox="0 0 ${S} ${S}" role="img" aria-label="Triangle for angle ${esc(g.ang)}: x is ${esc(g.lab[0])}, y is ${esc(g.lab[1])}, r is ${esc(g.lab[2])}">` +
+    `<path d="M6 ${c}H${S - 6}M${c} 6V${S - 6}" stroke="var(--mute)" stroke-width="1.5"/>` + T(S - 6, c - 6, 'x', 'end') + T(c + 7, 16, 'y', 'start') +
+    `<path d="M${c} ${c}L${px} ${py}V${c}Z" fill="var(--soft)" stroke="var(--main)" stroke-width="2.5" stroke-linejoin="round"/>` +
+    `<path d="M${px - sx * 9} ${c}v${-sy * 9}h${sx * 9}" fill="none" stroke="var(--main)" stroke-width="1.5"/>` +
+    `<path d="M${c + R} ${c}A${R} ${R} 0 ${big} 0 ${c + R * Math.cos(t)} ${c - R * Math.sin(t)}" fill="none" stroke="var(--org)" stroke-width="2"/>` + (x > 0 && y < 0 ? T(c - 19, c - 9, g.ang, 'end', 'var(--org)') : T(c + 21, c + (x > 0 ? 15 : -8), g.ang, 'start', 'var(--org)')) +
+    T((c + px) / 2, c + (sy > 0 ? 16 : -7), g.lab[0], 'middle') + T(px + sx * 6, (c + py) / 2 + 4, g.lab[1], sx > 0 ? 'start' : 'end') + T(rx, ry, g.lab[2], up * nx > 0.25 ? 'start' : up * nx < -0.25 ? 'end' : 'middle') + '</svg>';
+}
+function plot(g){
+  if (g.tri) return tri(g);
+  const W = 360, [x0, x1] = g.x, [y0, y1] = g.y; let [tx, ty] = Array.isArray(g.tick) ? g.tick : [g.tick || 1, g.tick || 1]; if (g.pi) tx = Math.PI / g.pi;
+  let u = W / (x1 - x0), v = u; if ((y1 - y0) * v > 440) v = 440 / (y1 - y0); if ((y1 - y0) * v < 200) v = 200 / (y1 - y0);
+  const H = Math.round((y1 - y0) * v), X = x => (x - x0) * u, Y = y => (y1 - y) * v;
+  const va = g.va || [], ha = g.ha || [], nm = n => { n = +(+n).toFixed(4); return n < 0 ? '\u2212' + (-n) : '' + n; };
+  const steps = (lo, hi, t) => { const r = []; for (let i = Math.ceil(lo / t - 1e-9); i * t <= hi + 1e-9; i++) r.push(+(i * t).toFixed(6)); return r; };
+  const fs = [].concat(g.f).map(ex => new Function('x', 'return ' + ex)), f0 = fs[0];
+  const boxes = [], tw = (t, px) => t.length * px;
+  const box = (x, y, w, h, anchor) => { const l = anchor === 'end' ? x - w : anchor === 'middle' ? x - w / 2 : x; boxes.push([l - 2, y - h, l + w + 2, y + 3]); };
+  const hits = (x, y, w, h, anchor) => { const l = anchor === 'end' ? x - w : anchor === 'middle' ? x - w / 2 : x; return boxes.some(([a, b, c, d]) => l < c && l + w > a && y - h < d && y + 2 > b); };
+  const labels = [];
+  // asymptote labels in a corner the curve does not use
+  if (!g.axes) {
+    va.forEach((a, i) => {
+      const L = f0(a - 1e-4), R = f0(a + 1e-4), t = 'x = ' + ((g.vl && g.vl[i]) || nm(a));
+      const c = L < 0 ? [-1, 0] : R < 0 ? [1, 0] : L > 0 ? [-1, 1] : [1, 1];
+      const x = X(a) + 5 * c[0], y = c[1] ? H - 8 : 14, an = c[0] < 0 ? 'end' : 'start';
+      labels.push(`<text x="${x}" y="${y}" text-anchor="${an}" style="fill:var(--acc)">${t}</text>`); box(x, y, tw(t, 6.6), 12, an);
+    });
+    ha.forEach((b, i) => {
+      const left = !!g.hl0, ex = left ? x0 + (x1 - x0) * 0.02 : x1 - (x1 - x0) * 0.02, fy = f0(ex), t = 'y = ' + ((g.hl && g.hl[i]) || nm(b));
+      const below = fy > b, x = left ? 4 : W - 4, y = below ? Y(b) + 15 : Y(b) - 5, an = left ? 'start' : 'end';
+      labels.push(`<text x="${x}" y="${y}" text-anchor="${an}" style="fill:var(--acc)">${t}</text>`); box(x, y, tw(t, 6.6), 12, an);
+    });
+  }
+  const pl = [];
+  (g.pts || []).forEach(([px, py, l, pos]) => {
+    const w = (pos || 'ne').includes('w'), s = (pos || 'ne').includes('s'), t = l || '(' + nm(px) + ', ' + nm(py) + ')';
+    const x = X(px) + (w ? -7 : 7), y = Y(py) + (s ? 15 : -7), an = w ? 'end' : 'start';
+    pl.push(`<circle cx="${X(px)}" cy="${Y(py)}" r="4" fill="var(--ink)"/><text x="${x}" y="${y}" text-anchor="${an}">${esc(t)}</text>`);
+    box(x, y, tw(t, 6.6), 12, an); boxes.push([X(px) - 6, Y(py) - 6, X(px) + 6, Y(py) + 6]);
+  });
+  const cid = 'gc' + (plot.n = (plot.n || 0) + 1);
+  let o = `<svg viewBox="-1 -1 ${W + 2} ${H + 2}" role="img" aria-label="Graph for this step"><clipPath id="${cid}"><rect width="${W}" height="${H}"/></clipPath>`;
+  steps(x0, x1, tx).forEach(k => o += `<line x1="${X(k)}" y1="0" x2="${X(k)}" y2="${H}" stroke="var(--soft)"/>`);
+  steps(y0, y1, ty).forEach(k => o += `<line x1="0" y1="${Y(k)}" x2="${W}" y2="${Y(k)}" stroke="var(--soft)"/>`);
+  const ax = Math.min(Math.max(Y(0), 0), H), ay = Math.min(Math.max(X(0), 0), W);
+  if (y0 <= 0 && y1 >= 0) o += `<line x1="0" y1="${Y(0)}" x2="${W}" y2="${Y(0)}" stroke="var(--mute)" stroke-width="1.5"/>`;
+  if (x0 <= 0 && x1 >= 0) o += `<line x1="${X(0)}" y1="0" x2="${X(0)}" y2="${H}" stroke="var(--mute)" stroke-width="1.5"/>`;
+  const piL = k => { const n = Math.round(k / (Math.PI / 4)), g_ = (a, b) => b ? g_(b, a % b) : a, c = g_(Math.abs(n), 4), p = n / c, q = 4 / c; return (p < 0 ? '\u2212' : '') + (Math.abs(p) === 1 ? '' : Math.abs(p)) + '\u03c0' + (q === 1 ? '' : '/' + q); };
+  steps(x0, x1, g.pi ? Math.PI / 2 : 2 * tx).forEach(k => { const t = g.pi ? piL(k) : nm(k), x = X(k), y = ax > H - 14 ? ax - 4 : ax + 12;
+    if (k && x > 8 && x < W - 8 && !(!g.axes && va.includes(k)) && !hits(x, y, tw(t, 5.6), 9, 'middle')) o += `<text class="tk" x="${x}" y="${y}" text-anchor="middle">${t}</text>`; });
+  steps(y0, y1, 2 * ty).forEach(k => { const t = nm(k), an = ay < 30 ? 'start' : 'end', x = ay < 30 ? ay + 4 : ay - 4, y = Y(k) + 3;
+    if (k && Y(k) > 10 && Y(k) < H - 6 && !(!g.axes && ha.includes(k)) && !hits(x, y, tw(t, 5.6), 9, an)) o += `<text class="tk" x="${x}" y="${y}" text-anchor="${an}">${t}</text>`; });
+  if (!g.axes) {
+    va.forEach(a => o += `<line x1="${X(a)}" y1="0" x2="${X(a)}" y2="${H}" stroke="var(--acc)" stroke-width="1.5" stroke-dasharray="6 4"/>`);
+    ha.forEach(b => o += `<line x1="0" y1="${Y(b)}" x2="${W}" y2="${Y(b)}" stroke="var(--acc)" stroke-width="1.5" stroke-dasharray="6 4"/>`);
+  }
+  const lo = g.dom ? Math.max(x0, g.dom[0]) : x0, hi = g.dom ? Math.min(x1, g.dom[1]) : x1, pad = y1 - y0;
+  const cuts = [lo, ...va.filter(a => a > lo && a < hi).sort((a, b) => a - b), hi];
+  fs.forEach((f, fi) => {
+    for (let i = 0; i < cuts.length - 1; i++) {
+      const a = cuts[i] + (i ? 1e-6 : 0), b = cuts[i + 1] - (i < cuts.length - 2 ? 1e-6 : 0);
+      let d = '', on = false;
+      for (let k = 0; k <= 600; k++) {
+        const x = a + (b - a) * k / 600, y = f(x);
+        if (!isFinite(y) || y < y0 - pad || y > y1 + pad) { on = false; continue; }
+        d += (on ? 'L' : 'M') + X(x).toFixed(1) + ' ' + Y(y).toFixed(1); on = true;
+      }
+      if (d) o += `<path d="${d}" fill="none" stroke="${fi ? 'var(--org)' : 'var(--main)'}" stroke-width="2.5" stroke-linejoin="round" clip-path="url(#${cid})"/>`;
+    }
+  });
+  return o + labels.join('') + pl.join('') + '</svg>';
+}
+const U = window.UNITS || [];
+const plain = l => l === 'Solution' ? '' : l.replace(/[^a-z0-9]/gi, '').toLowerCase();
+// links: #l93-ex4-7 (lesson 9.3, EX4, number 7); #l91b-ex1-3 (second section of 9.1); #l9R-q10-2 (review)
+const secs = L => [...new Set(L.qs.map(Q => Q.part))];
+const slug = (L, Q, P) => { const s = secs(L); return 'l' + L.id.replace('.', '') + (s.length > 1 ? 'ab'[s.indexOf(Q.part)] : '') + '-' + (L.review ? 'q' : '') + Q.n.toLowerCase() + '-' + P.l; };
+const label = (Q, P) => Q.n + ' number ' + P.l;
+const all = [];
+U.forEach(u => u.lessons.forEach(L => L.qs.forEach(Q => Q.items.forEach(P => all.push({u, L, Q, P, id: slug(L, Q, P)})))));
+const find = id => all.findIndex(x => x.id === id);
+let unit = '', lesson = '', cur = -1, work = false;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const go = el => el.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
+
+// add each new unit here, and add its dataN.js to the script list above
+const planned = [['9','Trigonometric Identities']];
+$('su').innerHTML += planned.map(([n, t]) => { const has = U.some(u => u.id === n); return `<option value="${n}"${has ? '' : ' disabled'}>Unit ${n}: ${t}${has ? '' : ' (coming soon)'}</option>`; }).join('');
+
+function setHash(h){ if (location.hash.slice(1) !== h) history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); try { localStorage.setItem('pc12-last', h); } catch(e) {} }
+function save(){ window.claude?.hot?.snapshot?.(() => ({unit, lesson, id: cur >= 0 ? all[cur].id : '', work})); }
+
+function pickUnit(id, lid){
+  const u = U.find(x => x.id === id);
+  unit = u ? id : '';
+  $('su').value = unit;
+  $('empty').hidden = !!u; $('grid').hidden = !u; $('sl').disabled = !u;
+  if (!u) { $('view').hidden = true; cur = -1; lesson = ''; $('sl').innerHTML = '<option value="">Choose a unit first</option>'; $('title').textContent = 'Choose a unit'; setHash(''); save(); return; }
+  $('title').textContent = `Unit ${u.id}: ${u.title}`;
+  $('sl').innerHTML = u.lessons.map(L => `<option value="${L.id}">${L.review ? `Unit ${u.id} Review` : `${L.id} ${esc(L.t)}`}</option>`).join('');
+  pickLesson(lid && u.lessons.some(L => L.id === lid) ? lid : u.lessons[0].id);
+}
+function pickLesson(lid){
+  const u = U.find(x => x.id === unit), L = u.lessons.find(x => x.id === lid);
+  lesson = lid; $('sl').value = lid;
+  const sec = secs(L), two = sec.length > 1;
+  const row = Q => `<div class="ex"><h4><b>${L.review ? 'Question ' + Q.n : Q.n}</b>${esc(Q.d)}</h4><div class="qrow">` + Q.items.map(P => `<button class="chip" data-id="${slug(L, Q, P)}" aria-label="${L.review ? 'Review question' : 'Lesson ' + L.id} ${label(Q, P)}">${P.l}</button>`).join('') + '</div></div>';
+  const col = (h, qs) => `<div class="col">${h}${qs.map(row).join('')}</div>`;
+  let cols;
+  if (two) cols = sec.map(k => { const [t, pg] = k.split(': '); return col(`<h3><b>${esc(t)}</b> · ${esc(pg)}</h3>`, L.qs.filter(Q => Q.part === k)); });
+  else { // one workbook section: split its exercises over two columns of about the same height
+    const h = Q => 1 + Math.ceil(Q.items.length / 9), tot = L.qs.reduce((a, Q) => a + h(Q), 0); let a = 0, n = L.qs.findIndex(Q => (a += h(Q)) >= tot / 2) + 1;
+    cols = [L.qs.slice(0, n), L.qs.slice(n)].filter(x => x.length).map(x => col('', x)); }
+  const [t0, p0] = sec[0].split(': ');
+  $('grid').innerHTML = `<section class="les"><h2><span>${L.review ? 'Unit ' + u.id : L.id}</span> ${esc(L.review ? 'Review' : L.t)}</h2>${two ? '' : `<div class="col"><h3><b>${esc(t0)}</b> · ${esc(p0)}</h3></div>`}<div class="cols" style="grid-template-columns:repeat(${cols.length},minmax(0,1fr))">${cols.join('')}</div></section>`;
+  if (cur >= 0 && all[cur].L.id === lid) document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-current', c.dataset.id === all[cur].id ? 'true' : 'false'));
+  else { cur = -1; $('view').hidden = true; setHash('l' + lid.replace('.', '')); }
+  save();
+}
+
+function show(i, opts = {}){
+  if (i < 0 || i >= all.length) return;
+  cur = i; work = !!opts.work;
+  const {u, L, Q, P, id} = all[cur];
+  if (unit !== u.id) pickUnit(u.id, L.id); else if (lesson !== L.id) pickLesson(L.id);
+  document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-current', c.dataset.id === id ? 'true' : 'false'));
+  $('view').hidden = false;
+  const tags = [L.review ? `<span class="tag">Unit ${esc(u.id)} Review</span>` : `<span class="tag">Practice ${esc(L.id)}</span>`];
+  tags.push(`<span class="tag">Workbook ${esc(Q.part.split(': ')[1])}</span>`);
+  if (Q.see) tags.push(`<span class="tag">See ${tex(Q.see)}</span>`);
+  $('meta').innerHTML = tags.join('');
+  $('stem').innerHTML = `<b>${Q.n}${L.review ? '.' : ''}</b> ` + tex(Q.p) + (Q.fig ? `<img class="fig" src="${Q.fig}" alt="Diagram for question ${Q.n}">` : '');
+  $('q').innerHTML = `<b class="n">${esc(P.l)}</b><span>${tex(P.q, true)}</span>` + (P.fig ? `<div class="figw"><img class="fig" src="${P.fig}" alt="Diagram for part ${esc(P.l)}"></div>` : '');
+  $('box').className = P.k ? 'ans hint' : 'ans'; $('lab').textContent = P.k ? 'Hint' : 'Answer';
+  $('ans').innerHTML = P.k ? tex(P.k) : line(P.a);
+  $('steps').innerHTML = P.s.map(([m, w, g], k) => `<li><div class="sd"><b>Step ${k + 1}:</b> ${tex(w)}</div><div class="sm">${line(m)}</div>${g ? `<div class="sg${g.tri ? ' t' : ''}">${plot(g)}</div>` : ''}</li>`).join('');
+  $('helps').innerHTML = Q.help.map(k => `<button aria-expanded="false" data-h="${k}">${tex(u.help[k].t)}</button>`).join('');
+  $('ref').className = 'ref'; $('ref').innerHTML = '';
+  const more = Q.more[P.m];
+  $('more').innerHTML = `<p class="mq">${tex(more.q, true)}</p><button id="bans">Show answer</button><p class="ma" id="ma">${tex(more.a, true).replace(/ \(2\) /, '<br>(2) ')}</p>`;
+  $('bans').onclick = () => { $('ma').classList.toggle('open'); $('bans').textContent = $('ma').classList.contains('open') ? 'Hide answer' : 'Show answer'; };
+  $('prev').disabled = cur === 0 || all[cur - 1].u.id !== u.id;
+  $('next').disabled = cur === all.length - 1 || all[cur + 1].u.id !== u.id;
+  paintWork();
+  setHash(id);
+  if (opts.scroll) go($('view'));
+}
+function paintWork(){
+  $('steps').hidden = !work;
+  $('bwork').textContent = work ? 'Hide work' : 'Show work';
+  $('bwork').setAttribute('aria-expanded', String(work));
+  save();
+}
+$('bwork').onclick = () => { work = !work; paintWork(); };
+$('su').onchange = () => pickUnit($('su').value);
+$('sl').onchange = () => pickLesson($('sl').value);
+$('grid').onclick = e => { const c = e.target.closest('.chip'); if (c) show(find(c.dataset.id), {scroll: true}); };
+$('prev').onclick = () => show(cur - 1);
+$('next').onclick = () => show(cur + 1);
+$('up').onclick = () => { const c = document.querySelector('.chip[aria-current=true]'); go(document.querySelector('header .band')); c?.focus({preventScroll: true}); };
+$('helps').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const open = b.getAttribute('aria-expanded') === 'true';
+  document.querySelectorAll('#helps button').forEach(x => x.setAttribute('aria-expanded', 'false'));
+  if (open) { $('ref').className = 'ref'; return; }
+  const h = all[cur].u.help[b.dataset.h];
+  b.setAttribute('aria-expanded', 'true');
+  $('ref').innerHTML = `<h3>${tex(h.t)}</h3><p>${html(h.b)}</p>`; $('ref').className = 'ref open';
+};
+function route(h, d){
+  if (!h) return false;
+  const i = find(h);
+  if (i >= 0) { show(i, {work: d && d.id === h ? d.work : false}); return true; }
+  const m = /^u(\d+)$/.exec(h);
+  if (m && U.some(u => u.id === m[1])) { pickUnit(m[1]); return true; }
+  const n = /^l(\d)(\d+|R)$/.exec(h);
+  if (n) { const lid = n[1] + '.' + n[2], u = U.find(x => x.lessons.some(L => L.id === lid)); if (u) { pickUnit(u.id, lid); return true; } }
+  return false;
+}
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (!(cur >= 0 && all[cur].id === h)) route(h); });
+addEventListener('claude:export', e => e.detail.setRows('#grid', all.map(x => ({Lesson: x.L.id, Question: label(x.Q, x.P), Answer: x.P.a || x.P.k || x.P.s[x.P.s.length - 1][0], Steps: x.P.s.map(s => s[1] + ' → ' + s[0]).join(' | ')}))));
+function start(d){
+  d = d || {};
+  let last = ''; try { last = localStorage.getItem('pc12-last') || ''; } catch(e) {}
+  const ok = route(d.id, d) || (d.lesson && route('l' + d.lesson.replace('.', ''))) || (d.unit && route('u' + d.unit)) || route(location.hash.slice(1)) || route(last) || (U.length === 1 && route('u' + U[0].id));
+  if (ok && cur >= 0) requestAnimationFrame(() => $('view').scrollIntoView({block: 'start'}));
+}
+const hot = window.claude?.hot;
+hot?.ready ? hot.ready(start) : start(hot?.data ?? {});
+}
+</script>
+</body>
+</html>
