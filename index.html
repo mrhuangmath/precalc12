@@ -48,7 +48,7 @@ header{padding:14px 16px 0}
 <header>
 <div class="hrow">
 <!-- course menu is hidden for now: delete the word hidden in the next line to show it -->
-<nav class="menu" aria-label="Courses">
+<nav class="menu" aria-label="Courses" hidden>
 <a href="https://mrhuangmath.github.io/ibmath11/">IB Math 11</a>
 <a href="index.html" aria-current="page">Pre-Calc 12</a>
 <span aria-disabled="true" title="Coming soon">Pre-Calc 11<small>coming soon</small></span>
@@ -316,8 +316,6 @@ function show(i, opts = {}){
   document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-current', c.dataset.id === id ? 'true' : 'false'));
   $('view').hidden = false;
   const tags = [L.review ? `<span class="tag">Unit ${esc(u.id)} Review</span>` : `<span class="tag">Practice ${esc(L.id)}</span>`];
-  tags.push(`<span class="tag">Workbook ${esc(Q.part.split(': ')[1])}</span>`);
-  if (Q.see) tags.push(`<span class="tag">See ${tex(Q.see)}</span>`);
   $('meta').innerHTML = tags.join('');
   $('stem').innerHTML = `<b>${Q.n}${L.review ? '.' : ''}</b> ` + tex(Q.p) + (Q.fig ? `<img class="fig" src="${Q.fig}" alt="Diagram for question ${Q.n}">` : '');
   $('q').innerHTML = `<b class="n">${esc(P.l)}</b><span>${tex(P.q, true)}</span>` + (P.fig ? `<div class="figw"><img class="fig" src="${P.fig}" alt="Diagram for part ${esc(P.l)}"></div>` : '');
@@ -372,7 +370,7 @@ addEventListener('claude:export', e => e.detail.setRows('#grid', all.map(x => ({
 function start(d){
   d = d || {};
   let last = ''; try { last = localStorage.getItem('pc12-last') || ''; } catch(e) {}
-  const ok = route(d.id, d) || (d.lesson && route('l' + d.lesson.replace('.', ''))) || (d.unit && route('u' + d.unit)) || route(location.hash.slice(1)) || route(last) || (U.length === 1 && route('u' + U[0].id));
+  const ok = route(d.id, d) || (d.lesson && route('l' + d.lesson.replace('.', ''))) || (d.unit && route('u' + d.unit)) || route(location.hash.slice(1)) || route(last);
   if (ok && cur >= 0) requestAnimationFrame(() => $('view').scrollIntoView({block: 'start'}));
 }
 const hot = window.claude?.hot;
